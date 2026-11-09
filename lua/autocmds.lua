@@ -223,7 +223,6 @@ if vim.fn.has 'nvim-0.13.0' == 1 then
     group = put_table.put_augroup,
     callback = function()
       local operator = vim.v.event.operator
-      vim.print(operator)
       if vim.fn.getregtype(put_table.put_register) == 'V' then
         if operator == 'p' then
           -- Go one line down
