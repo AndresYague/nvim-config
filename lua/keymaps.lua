@@ -34,6 +34,10 @@ vim.keymap.set('o', 'p', '}', { desc = 'Next empty line' })
 vim.keymap.set({ 'n', 'o', 'x' }, 'gh', '0', { desc = 'Go to line start' })
 vim.keymap.set({ 'n', 'o', 'x' }, 'gl', '$', { desc = 'Go to line end' })
 
+-- Remap gg and G like yose
+vim.keymap.set({ 'n', 'o', 'x' }, 'gk', 'gg', { desc = 'Go to line start' })
+vim.keymap.set({ 'n', 'o', 'x' }, 'gj', 'G', { desc = 'Go to line end' })
+
 -- Diagnostic keymaps
 vim.keymap.set(
   'n',
