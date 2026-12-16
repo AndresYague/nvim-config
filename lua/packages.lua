@@ -82,11 +82,7 @@ vim.pack.add {
   'https://github.com/kylechui/nvim-surround',
   'https://github.com/windwp/nvim-autopairs',
   'https://github.com/ysmb-wtsg/in-and-out.nvim',
-  -- 'https://github.com/shortcuts/no-neck-pain.nvim',
-  {
-    src = '/home/anzu/Projects/nvim_plugins/no-neck-pain.nvim',
-    version = 'use_this',
-  },
+  'https://codeberg.org/AndresYague/no-neck-pain.nvim',
 
   -- previewers
   'https://github.com/OXY2DEV/markview.nvim',
