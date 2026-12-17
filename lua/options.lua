@@ -33,7 +33,7 @@ vim.opt.showmode = false
 --  Remove this option if you want your OS clipboard to remain independent.
 vim.schedule(function()
   if vim.env.SSH_TTY then
-    vim.opt.clipboard = 'osc52'
+    vim.opt.clipboard = ''
   else
     vim.opt.clipboard = 'unnamedplus'
   end
