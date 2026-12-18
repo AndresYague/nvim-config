@@ -226,7 +226,6 @@ vim.lsp.enable(all_servers)
 
 -- Command to install mypy stubs using mason's venv
 vim.api.nvim_create_user_command('MypyStubInstall', function(args)
-  vim.fn.stdpath 'data'
   local mason_mypy_pip = vim.fn.stdpath 'data'
     .. '/mason/packages/mypy/venv/bin/pip'
 
