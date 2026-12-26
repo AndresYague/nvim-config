@@ -16,7 +16,7 @@ require('codecompanion').setup {
       ollama = function()
         return require('codecompanion.adapters').extend('ollama', {
           env = {
-            url = os.getenv 'CODECOMPANION_URL' or 'http://localhost:11434',
+            url = os.getenv 'CODECOMPANION_URL',
           },
 
           opts = {
