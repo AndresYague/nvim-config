@@ -33,6 +33,9 @@ end
 -- Swap the current word with the next one. Do so by looking at the closest
 -- word in front of the cursor and behind the cursor
 local function swap_words()
+  -- Adjust cursor to word start
+  vim.api.nvim_feedkeys('lb', 'nx', false)
+
   -- Cursor position before changes
   local cpos = vim.api.nvim_win_get_cursor(0)
 

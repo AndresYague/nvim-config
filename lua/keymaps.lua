@@ -130,7 +130,7 @@ vim.keymap.set(
 -- Terminal keymaps
 vim.keymap.set(
   't',
-  '<ESC><ESC>',
+  '<S-Space>',
   '<C-\\><C-n>',
   { desc = 'Exit terminal mode' }
 )
