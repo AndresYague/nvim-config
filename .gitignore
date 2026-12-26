@@ -1,5 +1,6 @@
-nvim-pack-lock.json
+clocks.csv
 colorscheme.txt
 lua/inactive
+nvim-pack-lock.json
+package-lock.json
 snippets
-clocks.csv
